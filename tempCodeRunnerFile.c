@@ -1,0 +1,1 @@
+printf("Array is sorted in decending order")
