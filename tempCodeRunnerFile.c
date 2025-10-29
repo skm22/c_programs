@@ -1,1 +1,1 @@
-printf("Array is sorted in decending order")
+ printf("\n %d \n",x);
